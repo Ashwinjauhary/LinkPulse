@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# User Data (Playwright session)
+user_data/
+
+# Logs
+bot_log.txt
+*.log
+
+# IDEs
+.vscode/
+.idea/
